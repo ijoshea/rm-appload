@@ -1,0 +1,8 @@
+{
+    "name": "Todoist",
+    "loadsBackend": false,
+    "entry": "/ui/todoist.qml",
+    "id": "todoist-example",
+    "supportsScaling": true,
+    "canHaveMultipleFrontends": false
+}
